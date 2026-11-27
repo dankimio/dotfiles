@@ -12,7 +12,6 @@ brew 'postgresql', restart_service: true
 brew 'redis', restart_service: true
 brew 'ssh-copy-id'
 brew 'uv'
-brew 'yarn'
 brew 'yt-dlp'
 brew 'zsh'
 
